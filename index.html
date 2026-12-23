@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Agenda refinería</title><link rel="stylesheet" href="estilo.css"></head><body>
+<header><div class="in cab"><div><strong>Agenda refinería</strong><span id="estado" role="status"></span></div><div><button id="recargar" type="button" hidden>Actualizar vista</button> <button id="salir" type="button" hidden>Salir</button></div></div>
+<nav aria-label="Focos de trabajo"><div class="in" id="tabs"></div></nav></header>
+<main class="in"><form id="acceso" hidden><h1>Conectar con los datos</h1><p>Los datos están en un repositorio privado de GitHub.</p>
+<label for="repo">Repositorio de datos (usuario/nombre)</label><input id="repo" required autocomplete="off" pattern="[\w.\-]+/[\w.\-]+">
+<label for="token">Token de solo lectura</label><input id="token" type="password" required autocomplete="off">
+<label class="chk"><input id="recordar" type="checkbox"> Recordar en este equipo (solo si es personal)</label>
+<button class="pri">Conectar</button><p id="error" class="hot" role="alert"></p></form><div id="vista"></div></main>
+<script src="app.js"></script></body></html>
